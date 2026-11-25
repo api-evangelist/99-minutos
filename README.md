@@ -120,11 +120,20 @@ Postman and Open Collection request collections.
 - [API Version 3 coverage super-geocoding API](https://apis.io/collections/99-minutos/open-99-minutos-super-geocoding-api/)
 - [API Version 3 coverage webhooks API](https://apis.io/collections/99-minutos/open-99-minutos-webhooks-api/)
 
-#### Overlays (1)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [99 Minutos Api V3 Overlay](https://apis.io/overlays/99-minutos/99-minutos-api-v3-overlay/)
+- [99 Minutos Locations Api Certification Overlay](https://apis.io/overlays/99-minutos/99-minutos-locations-api-certification-overlay/)
+- [99 Minutos Orders Api Certification Overlay](https://apis.io/overlays/99-minutos/99-minutos-orders-api-certification-overlay/)
+- [99 Minutos Shipments Api Certification Overlay](https://apis.io/overlays/99-minutos/99-minutos-shipments-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [99 Minutos API Rules](https://apis.io/rules/99-minutos/99-minutos-rules/)
 
 #### Security (3)
 
@@ -159,18 +168,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.7** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 55.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 39.5 |
-| Developer ergonomics | 47.0 |
-| Access clarity | 43.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 66.1 |
+| Access clarity | 42.6 |
 
-**Agent readiness 37.6** — agent-ready
+**Agent readiness 36.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -195,8 +204,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/99-minutos/](https://apis.io/providers/99-minutos/).
 
