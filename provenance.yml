@@ -116,6 +116,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -182,6 +185,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/99-minutos-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -228,14 +234,41 @@ artifacts:
   overlays/99-minutos-api-v3-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/99-minutos-coverage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/99-minutos-documents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/99-minutos-locations-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/99-minutos-locations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/99-minutos-oauth-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/99-minutos-orders-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/99-minutos-orders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/99-minutos-shipments-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/99-minutos-shipments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/99-minutos-shipping-rates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/99-minutos-super-geocoding-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/99-minutos-webhooks-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   packages/99-minutos-packages.yml:
     method: searched
